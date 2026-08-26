@@ -8,6 +8,10 @@
 
 <style>
 
+/* ================================
+   RESET
+================================ */
+
 * {
     margin: 0;
     padding: 0;
@@ -15,15 +19,22 @@
     font-family: "Segoe UI", sans-serif;
 }
 
+
+/* ================================
+   BODY
+================================ */
+
 body {
     min-height: 100vh;
     overflow-x: hidden;
-    background: linear-gradient(
-        135deg,
-        #ff758c,
-        #ff7eb3,
-        #ffb6c1
-    );
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff758c,
+            #ff7eb3,
+            #ffb6c1
+        );
 
     display: flex;
     justify-content: center;
@@ -33,13 +44,14 @@ body {
 }
 
 
-/* =========================
+/* ================================
    CONTAINER
-========================= */
+================================ */
 
 .container {
     width: 100%;
     max-width: 700px;
+
     min-height: 100vh;
 
     padding: 30px 20px;
@@ -52,18 +64,21 @@ body {
 }
 
 
-/* =========================
+/* ================================
    CARD
-========================= */
+================================ */
 
 .card {
     width: 100%;
 
-    background: rgba(255,255,255,0.18);
+    background:
+        rgba(255,255,255,0.18);
 
     backdrop-filter: blur(15px);
 
-    border: 1px solid rgba(255,255,255,0.3);
+    border:
+        1px solid
+        rgba(255,255,255,0.3);
 
     border-radius: 30px;
 
@@ -72,9 +87,11 @@ body {
     text-align: center;
 
     box-shadow:
-        0 20px 50px rgba(0,0,0,0.2);
+        0 20px 50px
+        rgba(0,0,0,0.2);
 
-    animation: muncul 1.2s ease;
+    animation:
+        muncul 1.2s ease;
 
     position: relative;
 
@@ -101,9 +118,9 @@ body {
 }
 
 
-/* =========================
+/* ================================
    JUDUL
-========================= */
+================================ */
 
 h1 {
 
@@ -112,8 +129,8 @@ h1 {
     margin-bottom: 10px;
 
     text-shadow:
-        0 4px 10px rgba(0,0,0,.2);
-
+        0 4px 10px
+        rgba(0,0,0,.2);
 }
 
 
@@ -123,10 +140,7 @@ h1 {
 
     font-weight: bold;
 
-    color: #fff;
-
     margin-bottom: 15px;
-
 }
 
 
@@ -135,13 +149,12 @@ h1 {
     font-size: 18px;
 
     margin-bottom: 25px;
-
 }
 
 
-/* =========================
-   KUE
-========================= */
+/* ================================
+   CAKE
+================================ */
 
 .cake {
 
@@ -151,10 +164,10 @@ h1 {
 
     height: 150px;
 
-    margin: 20px auto 30px;
+    margin:
+        20px auto 30px;
 
     cursor: pointer;
-
 }
 
 
@@ -170,7 +183,8 @@ h1 {
 
     height: 80px;
 
-    background: #ff8fab;
+    background:
+        #ff8fab;
 
     border-radius:
         10px
@@ -179,8 +193,8 @@ h1 {
         20px;
 
     box-shadow:
-        inset 0 -10px rgba(0,0,0,.08);
-
+        inset 0 -10px
+        rgba(0,0,0,.08);
 }
 
 
@@ -196,10 +210,9 @@ h1 {
 
     height: 35px;
 
-    background: #fff;
+    background: white;
 
     border-radius: 50%;
-
 }
 
 
@@ -215,11 +228,10 @@ h1 {
 
     height: 25px;
 
-    background: #fff;
+    background: white;
 
     border-radius:
         0 0 50% 50%;
-
 }
 
 
@@ -235,16 +247,16 @@ h1 {
 
     height: 50px;
 
-    background: #ffd166;
+    background:
+        #ffd166;
 
     border-radius: 5px;
-
 }
 
 
-/* =========================
-   API LILIN
-========================= */
+/* ================================
+   FLAME
+================================ */
 
 .flame {
 
@@ -258,7 +270,8 @@ h1 {
 
     height: 30px;
 
-    background: #ffdd00;
+    background:
+        #ffdd00;
 
     border-radius:
         50%
@@ -266,31 +279,27 @@ h1 {
         50%
         0;
 
-    transform: rotate(-45deg);
+    transform:
+        rotate(-45deg);
 
     animation:
         api .6s
         infinite alternate;
-
 }
 
 
 @keyframes api {
 
     from {
-
         transform:
             rotate(-45deg)
             scale(.9);
-
     }
 
     to {
-
         transform:
             rotate(-45deg)
             scale(1.1);
-
     }
 
 }
@@ -301,21 +310,19 @@ h1 {
     font-size: 14px;
 
     opacity: .9;
-
 }
 
 
-/* =========================
+/* ================================
    BUTTON
-========================= */
+================================ */
 
 button {
 
     border: none;
 
     padding:
-        14px
-        25px;
+        14px 25px;
 
     border-radius: 30px;
 
@@ -336,7 +343,6 @@ button {
     box-shadow:
         0 8px 20px
         rgba(0,0,0,.15);
-
 }
 
 
@@ -349,7 +355,6 @@ button:hover {
     box-shadow:
         0 12px 25px
         rgba(0,0,0,.25);
-
 }
 
 
@@ -357,13 +362,12 @@ button:active {
 
     transform:
         scale(.95);
-
 }
 
 
-/* =========================
-   PESAN
-========================= */
+/* ================================
+   MESSAGE
+================================ */
 
 .message {
 
@@ -382,35 +386,29 @@ button:active {
 
     animation:
         pesan .8s ease;
-
 }
 
 
 .message.show {
 
     display: block;
-
 }
 
 
 @keyframes pesan {
 
     from {
-
         opacity: 0;
 
         transform:
             scale(.8);
-
     }
 
     to {
-
         opacity: 1;
 
         transform:
             scale(1);
-
     }
 
 }
@@ -419,7 +417,6 @@ button:active {
 .message h2 {
 
     margin-bottom: 15px;
-
 }
 
 
@@ -428,70 +425,222 @@ button:active {
     font-weight: bold;
 
     font-size: 20px;
-
-    color: #fff;
-
 }
 
 
-/* =========================
-   KEJUTAN
-========================= */
+/* =================================================
+   MODAL
+================================================= */
 
-.surprise {
+.modal {
 
-    display: none;
+    position: fixed;
 
-    margin-top: 20px;
+    top: 0;
+    left: 0;
 
-    font-size: 28px;
+    width: 100%;
+    height: 100%;
+
+    background:
+        rgba(0,0,0,0.65);
+
+    backdrop-filter:
+        blur(8px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition:
+        .4s ease;
+
+    z-index: 999;
+}
+
+
+/* MODAL AKTIF */
+
+.modal.active {
+
+    opacity: 1;
+
+    visibility: visible;
+}
+
+
+/* ================================
+   MODAL BOX
+================================ */
+
+.modal-box {
+
+    width: 100%;
+
+    max-width: 500px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff758c,
+            #ff7eb3
+        );
+
+    border-radius: 30px;
+
+    padding:
+        40px 25px;
+
+    text-align: center;
+
+    position: relative;
+
+    box-shadow:
+        0 30px 80px
+        rgba(0,0,0,.4);
+
+    transform:
+        scale(.5)
+        rotate(-5deg);
+
+    opacity: 0;
+
+    transition:
+        .5s
+        cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+
+/* BOX AKTIF */
+
+.modal.active .modal-box {
+
+    transform:
+        scale(1)
+        rotate(0);
+
+    opacity: 1;
+}
+
+
+/* ================================
+   CLOSE
+================================ */
+
+.close {
+
+    position: absolute;
+
+    right: 18px;
+
+    top: 15px;
+
+    width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255,255,255,.25);
+
+    color: white;
+
+    font-size: 20px;
+
+    padding: 0;
+
+    margin: 0;
+
+    box-shadow: none;
+}
+
+
+.close:hover {
+
+    background:
+        rgba(255,255,255,.4);
+
+    transform:
+        rotate(90deg);
+}
+
+
+/* ================================
+   MODAL CONTENT
+================================ */
+
+.modal-icon {
+
+    font-size: 70px;
+
+    margin-bottom: 15px;
 
     animation:
-        surprise .8s ease;
-
+        bounce 1.2s
+        infinite alternate;
 }
 
 
-.surprise.show {
+@keyframes bounce {
 
-    display: block;
-
-}
-
-
-@keyframes surprise {
-
-    0% {
+    from {
 
         transform:
-            scale(0);
-
-        opacity: 0;
-
+            translateY(0)
+            rotate(-5deg);
     }
 
-    80% {
+    to {
 
         transform:
-            scale(1.2);
-
-        opacity: 1;
-
-    }
-
-    100% {
-
-        transform:
-            scale(1);
-
+            translateY(-15px)
+            rotate(5deg);
     }
 
 }
 
 
-/* =========================
-   HATI
-========================= */
+.modal-box h2 {
+
+    font-size: 30px;
+
+    margin-bottom: 15px;
+}
+
+
+.modal-box p {
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    margin-bottom: 15px;
+}
+
+
+.love {
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    margin:
+        20px 0;
+}
+
+
+/* ================================
+   HEART
+================================ */
 
 .heart {
 
@@ -499,17 +648,14 @@ button:active {
 
     bottom: -30px;
 
-    font-size: 25px;
+    pointer-events: none;
+
+    z-index: 1000;
 
     animation:
         terbang
         linear
         forwards;
-
-    pointer-events: none;
-
-    z-index: 10;
-
 }
 
 
@@ -522,7 +668,6 @@ button:active {
             rotate(0deg);
 
         opacity: 1;
-
     }
 
     to {
@@ -532,15 +677,14 @@ button:active {
             rotate(360deg);
 
         opacity: 0;
-
     }
 
 }
 
 
-/* =========================
+/* ================================
    FOOTER
-========================= */
+================================ */
 
 .footer {
 
@@ -549,27 +693,24 @@ button:active {
     font-size: 13px;
 
     opacity: .8;
-
 }
 
 
-/* =========================
-   RESPONSIVE HP
-========================= */
+/* ================================
+   MOBILE
+================================ */
 
 @media(max-width:500px) {
 
     h1 {
 
         font-size: 32px;
-
     }
 
 
     .nama {
 
         font-size: 25px;
-
     }
 
 
@@ -577,14 +718,12 @@ button:active {
 
         padding:
             30px 18px;
-
     }
 
 
     .message {
 
         font-size: 14px;
-
     }
 
 
@@ -594,7 +733,31 @@ button:active {
             12px 18px;
 
         font-size: 14px;
+    }
 
+
+    .modal-box {
+
+        padding:
+            35px 20px;
+    }
+
+
+    .modal-box h2 {
+
+        font-size: 25px;
+    }
+
+
+    .modal-box p {
+
+        font-size: 15px;
+    }
+
+
+    .modal-icon {
+
+        font-size: 60px;
     }
 
 }
@@ -607,13 +770,14 @@ button:active {
 <body>
 
 
-<div class="container">
+<!-- =========================================
+     MAIN
+========================================= -->
 
+<div class="container">
 
     <div class="card">
 
-
-        <!-- JUDUL -->
 
         <h1>
             🎉 Happy Birthday 🎉
@@ -621,7 +785,9 @@ button:active {
 
 
         <div class="nama">
+
             Kristi Ayuni ❤️
+
         </div>
 
 
@@ -633,10 +799,7 @@ button:active {
         </div>
 
 
-
-        <!-- =========================
-             KUE
-        ========================== -->
+        <!-- CAKE -->
 
         <div
             class="cake"
@@ -648,15 +811,11 @@ button:active {
                 id="flame"
             ></div>
 
-
             <div class="candle"></div>
-
 
             <div class="cake-top"></div>
 
-
             <div class="cream"></div>
-
 
             <div class="cake-body"></div>
 
@@ -671,37 +830,26 @@ button:active {
         </div>
 
 
-
         <br>
 
 
+        <!-- BUTTON -->
 
-        <!-- =========================
-             BUTTON
-        ========================== -->
-
-        <button
-            onclick="bukaPesan()"
-        >
+        <button onclick="bukaPesan()">
 
             💌 Buka Pesan
 
         </button>
 
 
-        <button
-            onclick="kejutan()"
-        >
+        <button onclick="bukaKejutan()">
 
             🎁 Klik Kejutan
 
         </button>
 
 
-
-        <!-- =========================
-             PESAN CINTA
-        ========================== -->
+        <!-- MESSAGE -->
 
         <div
             class="message"
@@ -717,28 +865,22 @@ button:active {
 
                 Selamat ulang tahun,
                 sayangku
-                <span class="highlight">
-                    Kristi Ayuni
-                </span>
+                <b>Kristi Ayuni</b>
                 🎂❤️
 
             </p>
-
 
             <br>
 
 
             <p>
 
-                Semoga di setiap
-                bertambahnya usia,
-                semakin banyak
-                kebahagiaan, kesehatan,
-                rezeki, dan hal-hal indah
-                yang datang dalam hidupmu.
+                Semoga di setiap bertambahnya
+                usia, semakin banyak kebahagiaan,
+                kesehatan, rezeki dan hal-hal
+                indah yang datang dalam hidupmu.
 
             </p>
-
 
             <br>
 
@@ -746,51 +888,24 @@ button:active {
             <p>
 
                 Aku juga ingin meminta maaf
-                karena sampai hari ini aku
-                masih belum bisa menjadi
-                suami yang sempurna untukmu.
+                karena sampai hari ini aku masih
+                belum bisa menjadi suami yang
+                sempurna untukmu.
 
             </p>
-
 
             <br>
 
 
             <p>
 
-                Tapi satu hal yang ingin
-                kamu tahu...
+                Tapi aku akan terus belajar
+                menjadi lebih baik.
+
+                Karena kamu sangat berarti
+                bagiku. ❤️
 
             </p>
-
-
-            <p>
-
-                Aku akan terus belajar
-                menjadi lebih baik,
-                bukan karena aku sempurna,
-                tapi karena
-
-                <b>
-                    kamu sangat berarti
-                    bagiku.
-                </b>
-
-                ❤️
-
-            </p>
-
-
-            <br>
-
-
-            <p>
-
-                Terima kasih sudah menjadi
-                bagian terindah dalam hidupku.
-
-            </p>
-
 
             <br>
 
@@ -810,71 +925,116 @@ button:active {
         </div>
 
 
-
-        <!-- =========================
-             KEJUTAN
-        ========================== -->
-
-        <div
-            class="surprise"
-            id="surprise"
-        >
-
-            💖💖💖
-
-            <br>
-
-
-            <span
-                style="
-                    font-size:20px;
-                "
-            >
-
-                Kamu adalah hadiah
-                terindah yang pernah
-                Tuhan kasih kepadaku. 🥰
-
-            </span>
-
-
-            <br><br>
-
-
-            🎂 ❤️ 💐 ❤️ 🎂
-
-
-            <br><br>
-
-
-            <span
-                style="
-                    font-size:18px;
-                "
-            >
-
-                I Love You
-                More Than Yesterday ❤️
-
-            </span>
-
-        </div>
-
-
-
-        <!-- FOOTER -->
-
         <div class="footer">
 
             Dibuat dengan ❤️
-            khusus untuk
-            Kristi Ayuni
+            khusus untuk Kristi Ayuni
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================
+     MODAL KEJUTAN
+========================================= -->
+
+<div
+    class="modal"
+    id="modalKejutan"
+    onclick="klikLuarModal(event)"
+>
+
+
+    <div class="modal-box">
+
+
+        <!-- CLOSE -->
+
+        <button
+            class="close"
+            onclick="tutupKejutan()"
+        >
+
+            ×
+
+        </button>
+
+
+        <!-- ICON -->
+
+        <div class="modal-icon">
+
+            🎁
 
         </div>
 
 
-    </div>
+        <h2>
 
+            Surprise!!! ❤️
+
+        </h2>
+
+
+        <p>
+
+            Hai sayang... 🥰
+
+        </p>
+
+
+        <p>
+
+            Kalau kamu sedang membaca
+            ini, berarti kamu berhasil
+            menemukan kejutan kecil
+            dariku. 😆❤️
+
+        </p>
+
+
+        <p>
+
+            Sebenarnya aku ingin memberikan
+            hadiah yang lebih besar...
+
+            tapi untuk sekarang,
+
+            <b>aku dulu hadiahnya. 🤣</b>
+
+        </p>
+
+
+        <div class="love">
+
+            ❤️ Kamu adalah hadiah
+            terindah dalam hidupku ❤️
+
+        </div>
+
+
+        <p>
+
+            Selamat ulang tahun,
+            istriku tercinta. 🎂💐
+
+        </p>
+
+
+        <button
+            onclick="tutupKejutan()"
+        >
+
+            ❤️ Tutup
+
+        </button>
+
+
+    </div>
 
 </div>
 
@@ -883,134 +1043,138 @@ button:active {
 <script>
 
 
-/* =====================================================
+/* =========================================
    BUKA PESAN
-===================================================== */
+========================================= */
 
 function bukaPesan() {
 
     const message =
-        document.getElementById("message");
+        document.getElementById(
+            "message"
+        );
 
-    const surprise =
-        document.getElementById("surprise");
-
-
-    /*
-        Tutup bagian KEJUTAN
-    */
-
-    surprise.classList.remove("show");
-
-
-    /*
-        Buka / tutup PESAN
-    */
-
-    message.classList.toggle("show");
-
-
-    /*
-        Jika pesan dibuka,
-        keluarkan hati
-    */
-
-    if (
-        message.classList.contains("show")
-    ) {
-
-        buatHati(20);
-
-    }
+    message.classList.toggle(
+        "show"
+    );
 
 }
 
 
 
-/* =====================================================
-   KEJUTAN
-===================================================== */
+/* =========================================
+   BUKA MODAL KEJUTAN
+========================================= */
 
-function kejutan() {
+function bukaKejutan() {
 
-    const message =
-        document.getElementById("message");
-
-    const surprise =
-        document.getElementById("surprise");
-
-
-    /*
-        Tutup bagian PESAN
-    */
-
-    message.classList.remove("show");
+    const modal =
+        document.getElementById(
+            "modalKejutan"
+        );
 
 
-    /*
-        Buka / tutup KEJUTAN
-    */
-
-    surprise.classList.toggle("show");
-
-
-    /*
-        Jika kejutan dibuka,
-        keluarkan banyak hati
-    */
-
-    if (
-        surprise.classList.contains("show")
-    ) {
-
-        buatHati(40);
-
-    }
-
-}
-
-
-
-/* =====================================================
-   TIUP LILIN
-===================================================== */
-
-function tiupLilin() {
-
-    const flame =
-        document.getElementById("flame");
-
-
-    /*
-        Matikan api
-    */
-
-    flame.style.display = "none";
-
-
-    /*
-        Pesan
-    */
-
-    alert(
-        "🎉 Yeay! Lilinnya mati! 🎂\n\n" +
-        "Sekarang jangan lupa buat permohonan ya ❤️"
+    modal.classList.add(
+        "active"
     );
 
 
     /*
-        Hati
+       Hati beterbangan
     */
 
-    buatHati(25);
+    buatHati(40);
 
 }
 
 
 
-/* =====================================================
-   HATI BERTERBANGAN
-===================================================== */
+/* =========================================
+   TUTUP MODAL
+========================================= */
+
+function tutupKejutan() {
+
+    const modal =
+        document.getElementById(
+            "modalKejutan"
+        );
+
+
+    modal.classList.remove(
+        "active"
+    );
+
+}
+
+
+
+/* =========================================
+   KLIK LUAR MODAL
+========================================= */
+
+function klikLuarModal(event) {
+
+    const modal =
+        document.getElementById(
+            "modalKejutan"
+        );
+
+
+    /*
+       Jika yang diklik adalah
+       background modal
+    */
+
+    if (
+        event.target === modal
+    ) {
+
+        tutupKejutan();
+
+    }
+
+}
+
+
+
+/* =========================================
+   TIUP LILIN
+========================================= */
+
+function tiupLilin() {
+
+    const flame =
+        document.getElementById(
+            "flame"
+        );
+
+
+    if (
+        flame.style.display !== "none"
+    ) {
+
+        flame.style.display =
+            "none";
+
+
+        alert(
+            "🎉 Yeay! Lilinnya mati! 🎂\n\n" +
+            "Sekarang jangan lupa buat permohonan ya ❤️"
+        );
+
+
+        buatHati(25);
+
+    }
+
+}
+
+
+
+/* =========================================
+   HATI
+========================================= */
 
 function buatHati(jumlah) {
 
@@ -1024,9 +1188,10 @@ function buatHati(jumlah) {
         setTimeout(
             () => {
 
-
                 const heart =
-                    document.createElement("div");
+                    document.createElement(
+                        "div"
+                    );
 
 
                 heart.className =
@@ -1055,30 +1220,18 @@ function buatHati(jumlah) {
                     ];
 
 
-                /*
-                    Posisi random
-                */
-
                 heart.style.left =
                     Math.random() * 100
                     + "vw";
 
 
-                /*
-                    Ukuran random
-                */
-
                 heart.style.fontSize =
                     (
                         15 +
-                        Math.random() * 25
+                        Math.random() * 30
                     )
                     + "px";
 
-
-                /*
-                    Kecepatan random
-                */
 
                 heart.style.animationDuration =
                     (
@@ -1093,10 +1246,6 @@ function buatHati(jumlah) {
                 );
 
 
-                /*
-                    Hapus setelah selesai
-                */
-
                 setTimeout(
                     () => {
 
@@ -1108,7 +1257,7 @@ function buatHati(jumlah) {
 
 
             },
-            i * 100
+            i * 80
         );
 
     }
@@ -1117,16 +1266,17 @@ function buatHati(jumlah) {
 
 
 
-/* =====================================================
+/* =========================================
    HATI OTOMATIS
-===================================================== */
+========================================= */
 
 setInterval(
     () => {
 
-
         const heart =
-            document.createElement("div");
+            document.createElement(
+                "div"
+            );
 
 
         heart.className =
@@ -1174,9 +1324,29 @@ setInterval(
 
 
     },
-    1200
+    1500
 );
 
+
+
+/* =========================================
+   ESC UNTUK MENUTUP MODAL
+========================================= */
+
+document.addEventListener(
+    "keydown",
+    function(event) {
+
+        if (
+            event.key === "Escape"
+        ) {
+
+            tutupKejutan();
+
+        }
+
+    }
+);
 
 </script>
 
