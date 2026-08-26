@@ -1,16 +1,25 @@
 <!DOCTYPE html>
 <html lang="id">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Happy Birthday Kristi Ayuni ❤️</title>
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>
+    Happy Birthday Kristi Ayuni ❤️
+</title>
+
 
 <style>
 
-/* ================================
+/* =====================================================
    RESET
-================================ */
+===================================================== */
 
 * {
     margin: 0;
@@ -20,12 +29,14 @@
 }
 
 
-/* ================================
+/* =====================================================
    BODY
-================================ */
+===================================================== */
 
 body {
+
     min-height: 100vh;
+
     overflow-x: hidden;
 
     background:
@@ -37,19 +48,24 @@ body {
         );
 
     display: flex;
+
     justify-content: center;
+
     align-items: center;
 
     color: white;
+
 }
 
 
-/* ================================
+/* =====================================================
    CONTAINER
-================================ */
+===================================================== */
 
 .container {
+
     width: 100%;
+
     max-width: 700px;
 
     min-height: 100vh;
@@ -57,24 +73,29 @@ body {
     padding: 30px 20px;
 
     display: flex;
+
     justify-content: center;
+
     align-items: center;
 
     position: relative;
+
 }
 
 
-/* ================================
+/* =====================================================
    CARD
-================================ */
+===================================================== */
 
 .card {
+
     width: 100%;
 
     background:
         rgba(255,255,255,0.18);
 
-    backdrop-filter: blur(15px);
+    backdrop-filter:
+        blur(15px);
 
     border:
         1px solid
@@ -96,31 +117,38 @@ body {
     position: relative;
 
     z-index: 2;
+
 }
 
 
 @keyframes muncul {
 
     from {
+
         opacity: 0;
+
         transform:
             translateY(40px)
             scale(.9);
+
     }
 
     to {
+
         opacity: 1;
+
         transform:
             translateY(0)
             scale(1);
+
     }
 
 }
 
 
-/* ================================
+/* =====================================================
    JUDUL
-================================ */
+===================================================== */
 
 h1 {
 
@@ -131,6 +159,7 @@ h1 {
     text-shadow:
         0 4px 10px
         rgba(0,0,0,.2);
+
 }
 
 
@@ -141,6 +170,7 @@ h1 {
     font-weight: bold;
 
     margin-bottom: 15px;
+
 }
 
 
@@ -149,12 +179,13 @@ h1 {
     font-size: 18px;
 
     margin-bottom: 25px;
+
 }
 
 
-/* ================================
+/* =====================================================
    CAKE
-================================ */
+===================================================== */
 
 .cake {
 
@@ -168,6 +199,7 @@ h1 {
         20px auto 30px;
 
     cursor: pointer;
+
 }
 
 
@@ -195,6 +227,7 @@ h1 {
     box-shadow:
         inset 0 -10px
         rgba(0,0,0,.08);
+
 }
 
 
@@ -210,9 +243,11 @@ h1 {
 
     height: 35px;
 
-    background: white;
+    background:
+        white;
 
     border-radius: 50%;
+
 }
 
 
@@ -228,10 +263,12 @@ h1 {
 
     height: 25px;
 
-    background: white;
+    background:
+        white;
 
     border-radius:
         0 0 50% 50%;
+
 }
 
 
@@ -251,12 +288,13 @@ h1 {
         #ffd166;
 
     border-radius: 5px;
+
 }
 
 
-/* ================================
-   FLAME
-================================ */
+/* =====================================================
+   API LILIN
+===================================================== */
 
 .flame {
 
@@ -285,21 +323,26 @@ h1 {
     animation:
         api .6s
         infinite alternate;
+
 }
 
 
 @keyframes api {
 
     from {
+
         transform:
             rotate(-45deg)
             scale(.9);
+
     }
 
     to {
+
         transform:
             rotate(-45deg)
             scale(1.1);
+
     }
 
 }
@@ -310,12 +353,13 @@ h1 {
     font-size: 14px;
 
     opacity: .9;
+
 }
 
 
-/* ================================
+/* =====================================================
    BUTTON
-================================ */
+===================================================== */
 
 button {
 
@@ -326,9 +370,11 @@ button {
 
     border-radius: 30px;
 
-    background: white;
+    background:
+        white;
 
-    color: #ff4f81;
+    color:
+        #ff4f81;
 
     font-size: 16px;
 
@@ -338,11 +384,13 @@ button {
 
     margin: 8px;
 
-    transition: .3s;
+    transition:
+        .3s;
 
     box-shadow:
         0 8px 20px
         rgba(0,0,0,.15);
+
 }
 
 
@@ -355,6 +403,7 @@ button:hover {
     box-shadow:
         0 12px 25px
         rgba(0,0,0,.25);
+
 }
 
 
@@ -362,12 +411,13 @@ button:active {
 
     transform:
         scale(.95);
+
 }
 
 
-/* ================================
+/* =====================================================
    MESSAGE
-================================ */
+===================================================== */
 
 .message {
 
@@ -386,29 +436,35 @@ button:active {
 
     animation:
         pesan .8s ease;
+
 }
 
 
 .message.show {
 
     display: block;
+
 }
 
 
 @keyframes pesan {
 
     from {
+
         opacity: 0;
 
         transform:
             scale(.8);
+
     }
 
     to {
+
         opacity: 1;
 
         transform:
             scale(1);
+
     }
 
 }
@@ -417,6 +473,7 @@ button:active {
 .message h2 {
 
     margin-bottom: 15px;
+
 }
 
 
@@ -425,21 +482,24 @@ button:active {
     font-weight: bold;
 
     font-size: 20px;
+
 }
 
 
-/* =================================================
+/* =====================================================
    MODAL
-================================================= */
+===================================================== */
 
 .modal {
 
     position: fixed;
 
     top: 0;
+
     left: 0;
 
     width: 100%;
+
     height: 100%;
 
     background:
@@ -464,22 +524,22 @@ button:active {
         .4s ease;
 
     z-index: 999;
+
 }
 
-
-/* MODAL AKTIF */
 
 .modal.active {
 
     opacity: 1;
 
     visibility: visible;
+
 }
 
 
-/* ================================
+/* =====================================================
    MODAL BOX
-================================ */
+===================================================== */
 
 .modal-box {
 
@@ -515,25 +575,31 @@ button:active {
 
     transition:
         .5s
-        cubic-bezier(.68,-0.55,.27,1.55);
+        cubic-bezier(
+            .68,
+            -0.55,
+            .27,
+            1.55
+        );
+
 }
 
 
-/* BOX AKTIF */
-
-.modal.active .modal-box {
+.modal.active
+.modal-box {
 
     transform:
         scale(1)
         rotate(0);
 
     opacity: 1;
+
 }
 
 
-/* ================================
+/* =====================================================
    CLOSE
-================================ */
+===================================================== */
 
 .close {
 
@@ -561,6 +627,7 @@ button:active {
     margin: 0;
 
     box-shadow: none;
+
 }
 
 
@@ -571,12 +638,13 @@ button:active {
 
     transform:
         rotate(90deg);
+
 }
 
 
-/* ================================
-   MODAL CONTENT
-================================ */
+/* =====================================================
+   MODAL ICON
+===================================================== */
 
 .modal-icon {
 
@@ -587,6 +655,7 @@ button:active {
     animation:
         bounce 1.2s
         infinite alternate;
+
 }
 
 
@@ -597,6 +666,7 @@ button:active {
         transform:
             translateY(0)
             rotate(-5deg);
+
     }
 
     to {
@@ -604,16 +674,22 @@ button:active {
         transform:
             translateY(-15px)
             rotate(5deg);
+
     }
 
 }
 
+
+/* =====================================================
+   MODAL TEXT
+===================================================== */
 
 .modal-box h2 {
 
     font-size: 30px;
 
     margin-bottom: 15px;
+
 }
 
 
@@ -624,6 +700,7 @@ button:active {
     line-height: 1.8;
 
     margin-bottom: 15px;
+
 }
 
 
@@ -635,12 +712,13 @@ button:active {
 
     margin:
         20px 0;
+
 }
 
 
-/* ================================
+/* =====================================================
    HEART
-================================ */
+===================================================== */
 
 .heart {
 
@@ -656,6 +734,7 @@ button:active {
         terbang
         linear
         forwards;
+
 }
 
 
@@ -668,6 +747,7 @@ button:active {
             rotate(0deg);
 
         opacity: 1;
+
     }
 
     to {
@@ -677,14 +757,15 @@ button:active {
             rotate(360deg);
 
         opacity: 0;
+
     }
 
 }
 
 
-/* ================================
+/* =====================================================
    FOOTER
-================================ */
+===================================================== */
 
 .footer {
 
@@ -693,24 +774,27 @@ button:active {
     font-size: 13px;
 
     opacity: .8;
+
 }
 
 
-/* ================================
+/* =====================================================
    MOBILE
-================================ */
+===================================================== */
 
 @media(max-width:500px) {
 
     h1 {
 
         font-size: 32px;
+
     }
 
 
     .nama {
 
         font-size: 25px;
+
     }
 
 
@@ -718,12 +802,14 @@ button:active {
 
         padding:
             30px 18px;
+
     }
 
 
     .message {
 
         font-size: 14px;
+
     }
 
 
@@ -733,6 +819,7 @@ button:active {
             12px 18px;
 
         font-size: 14px;
+
     }
 
 
@@ -740,24 +827,28 @@ button:active {
 
         padding:
             35px 20px;
+
     }
 
 
     .modal-box h2 {
 
         font-size: 25px;
+
     }
 
 
     .modal-box p {
 
         font-size: 15px;
+
     }
 
 
     .modal-icon {
 
         font-size: 60px;
+
     }
 
 }
@@ -770,17 +861,39 @@ button:active {
 <body>
 
 
-<!-- =========================================
+<!-- =====================================================
+     MUSIK
+===================================================== -->
+
+<audio
+    id="musik"
+    loop
+>
+
+    <source
+        src="001.mp3"
+        type="audio/mpeg"
+    >
+
+</audio>
+
+
+
+<!-- =====================================================
      MAIN
-========================================= -->
+===================================================== -->
 
 <div class="container">
 
     <div class="card">
 
 
+        <!-- JUDUL -->
+
         <h1>
+
             🎉 Happy Birthday 🎉
+
         </h1>
 
 
@@ -799,7 +912,10 @@ button:active {
         </div>
 
 
-        <!-- CAKE -->
+
+        <!-- =================================================
+             KUE
+        ================================================== -->
 
         <div
             class="cake"
@@ -811,11 +927,15 @@ button:active {
                 id="flame"
             ></div>
 
+
             <div class="candle"></div>
+
 
             <div class="cake-top"></div>
 
+
             <div class="cream"></div>
+
 
             <div class="cake-body"></div>
 
@@ -833,23 +953,42 @@ button:active {
         <br>
 
 
-        <!-- BUTTON -->
+        <!-- =================================================
+             BUTTON
+        ================================================== -->
 
-        <button onclick="bukaPesan()">
+        <button
+            onclick="bukaPesan()"
+        >
 
             💌 Buka Pesan
 
         </button>
 
 
-        <button onclick="bukaKejutan()">
+        <button
+            onclick="bukaKejutan()"
+        >
 
             🎁 Klik Kejutan
 
         </button>
 
 
-        <!-- MESSAGE -->
+        <button
+            onclick="toggleMusik()"
+            id="btnMusik"
+        >
+
+            🎵 Putar Musik
+
+        </button>
+
+
+
+        <!-- =================================================
+             PESAN
+        ================================================== -->
 
         <div
             class="message"
@@ -857,7 +996,9 @@ button:active {
         >
 
             <h2>
+
                 ❤️ Untuk Istriku Tercinta ❤️
+
             </h2>
 
 
@@ -869,6 +1010,7 @@ button:active {
                 🎂❤️
 
             </p>
+
 
             <br>
 
@@ -882,6 +1024,7 @@ button:active {
 
             </p>
 
+
             <br>
 
 
@@ -893,6 +1036,7 @@ button:active {
                 sempurna untukmu.
 
             </p>
+
 
             <br>
 
@@ -906,6 +1050,7 @@ button:active {
                 bagiku. ❤️
 
             </p>
+
 
             <br>
 
@@ -925,6 +1070,9 @@ button:active {
         </div>
 
 
+
+        <!-- FOOTER -->
+
         <div class="footer">
 
             Dibuat dengan ❤️
@@ -932,15 +1080,16 @@ button:active {
 
         </div>
 
+
     </div>
 
 </div>
 
 
 
-<!-- =========================================
+<!-- =====================================================
      MODAL KEJUTAN
-========================================= -->
+===================================================== -->
 
 <div
     class="modal"
@@ -1004,7 +1153,9 @@ button:active {
 
             tapi untuk sekarang,
 
-            <b>aku dulu hadiahnya. 🤣</b>
+            <b>
+                aku dulu hadiahnya. 🤣
+            </b>
 
         </p>
 
@@ -1043,9 +1194,21 @@ button:active {
 <script>
 
 
-/* =========================================
+/* =====================================================
+   ELEMENT MUSIK
+===================================================== */
+
+const musik =
+    document.getElementById("musik");
+
+const btnMusik =
+    document.getElementById("btnMusik");
+
+
+
+/* =====================================================
    BUKA PESAN
-========================================= */
+===================================================== */
 
 function bukaPesan() {
 
@@ -1053,6 +1216,7 @@ function bukaPesan() {
         document.getElementById(
             "message"
         );
+
 
     message.classList.toggle(
         "show"
@@ -1062,9 +1226,9 @@ function bukaPesan() {
 
 
 
-/* =========================================
-   BUKA MODAL KEJUTAN
-========================================= */
+/* =====================================================
+   BUKA KEJUTAN
+===================================================== */
 
 function bukaKejutan() {
 
@@ -1074,9 +1238,35 @@ function bukaKejutan() {
         );
 
 
+    /*
+       Tampilkan modal
+    */
+
     modal.classList.add(
         "active"
     );
+
+
+    /*
+       Putar musik
+    */
+
+    musik.play()
+        .then(() => {
+
+            btnMusik.innerHTML =
+                "⏸️ Matikan Musik";
+
+        })
+        .catch(() => {
+
+            /*
+               Jika browser menolak
+               autoplay, pengguna bisa
+               menekan tombol musik.
+            */
+
+        });
 
 
     /*
@@ -1089,9 +1279,9 @@ function bukaKejutan() {
 
 
 
-/* =========================================
-   TUTUP MODAL
-========================================= */
+/* =====================================================
+   TUTUP KEJUTAN
+===================================================== */
 
 function tutupKejutan() {
 
@@ -1101,17 +1291,32 @@ function tutupKejutan() {
         );
 
 
+    /*
+       Tutup modal
+    */
+
     modal.classList.remove(
         "active"
     );
+
+
+    /*
+       Musik tetap menyala.
+
+       Kalau ingin musik berhenti
+       ketika modal ditutup, hapus
+       tanda // pada musik.pause().
+    */
+
+    // musik.pause();
 
 }
 
 
 
-/* =========================================
+/* =====================================================
    KLIK LUAR MODAL
-========================================= */
+===================================================== */
 
 function klikLuarModal(event) {
 
@@ -1120,11 +1325,6 @@ function klikLuarModal(event) {
             "modalKejutan"
         );
 
-
-    /*
-       Jika yang diklik adalah
-       background modal
-    */
 
     if (
         event.target === modal
@@ -1138,9 +1338,39 @@ function klikLuarModal(event) {
 
 
 
-/* =========================================
+/* =====================================================
+   MUSIK ON / OFF
+===================================================== */
+
+function toggleMusik() {
+
+    if (
+        musik.paused
+    ) {
+
+        musik.play();
+
+        btnMusik.innerHTML =
+            "⏸️ Matikan Musik";
+
+    }
+
+    else {
+
+        musik.pause();
+
+        btnMusik.innerHTML =
+            "🎵 Putar Musik";
+
+    }
+
+}
+
+
+
+/* =====================================================
    TIUP LILIN
-========================================= */
+===================================================== */
 
 function tiupLilin() {
 
@@ -1172,9 +1402,9 @@ function tiupLilin() {
 
 
 
-/* =========================================
-   HATI
-========================================= */
+/* =====================================================
+   HATI BERTERBANGAN
+===================================================== */
 
 function buatHati(jumlah) {
 
@@ -1266,9 +1496,9 @@ function buatHati(jumlah) {
 
 
 
-/* =========================================
+/* =====================================================
    HATI OTOMATIS
-========================================= */
+===================================================== */
 
 setInterval(
     () => {
@@ -1329,9 +1559,9 @@ setInterval(
 
 
 
-/* =========================================
+/* =====================================================
    ESC UNTUK MENUTUP MODAL
-========================================= */
+===================================================== */
 
 document.addEventListener(
     "keydown",
@@ -1352,4 +1582,5 @@ document.addEventListener(
 
 
 </body>
+
 </html>
